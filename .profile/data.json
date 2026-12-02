@@ -1,0 +1,428 @@
+{
+ "key": "f7b40cc3",
+ "stars": 11,
+ "contributions": 1927,
+ "repos": 21,
+ "followers": 6,
+ "languages": [
+  [
+   "Python",
+   547250
+  ],
+  [
+   "C#",
+   388461
+  ],
+  [
+   "AutoHotkey",
+   330669
+  ],
+  [
+   "JavaScript",
+   172879
+  ],
+  [
+   "CSS",
+   39635
+  ],
+  [
+   "HTML",
+   19878
+  ],
+  [
+   "C++",
+   13013
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 36
+ },
+ "pins": [
+  {
+   "name": "RobloxChatLauncher",
+   "url": "https://github.com/RobloxChatLauncher/RobloxChatLauncher",
+   "text": "A secure, lightweight launcher designed to restore in-game communication and bring back the co-op gameplay Roblox removed behind facial and ID verification.",
+   "fork": false,
+   "stars": 26,
+   "language": "C#",
+   "topics": [
+    "csharp",
+    "expressjs",
+    "javascript",
+    "nodejs",
+    "roblox",
+    "docker",
+    "postgresql",
+    "swagger"
+   ]
+  },
+  {
+   "name": "Livia",
+   "url": "https://github.com/AlinaWan/Livia",
+   "text": "An avant-garde open-source C# automation framework and engine that brings reusable, extensible software architecture to Roblox macros, challenging the status quo of building automation as isolated, one-off scripts.",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "automation",
+    "csharp",
+    "macros",
+    "roblox",
+    "windows"
+   ]
+  },
+  {
+   "name": "storage-hunters-tool",
+   "url": "https://github.com/AlinaWan/storage-hunters-tool",
+   "text": "tool for lego storage hunters game",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "bees-tool",
+   "url": "https://github.com/AlinaWan/bees-tool",
+   "text": "tool for roblox bees game",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ctypes",
+    "macro",
+    "python",
+    "roblox",
+    "win32api"
+   ]
+  },
+  {
+   "name": "Hazel",
+   "url": "https://github.com/HazelLanguage/Hazel",
+   "text": "A compiler for the Hazel programming language.",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "hazel"
+   ]
+  },
+  {
+   "name": "dig-tool",
+   "url": "https://github.com/iamnotbobby/dig-tool",
+   "text": "tool for roblox dig game",
+   "fork": false,
+   "stars": 24,
+   "language": "Python",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "kc-dig-tool-configs",
+   "url": "https://github.com/AlinaWan/kc-dig-tool-configs",
+   "text": "Optimization guide/monorepo for the game Dig on Roblox",
+   "fork": false,
+   "stars": 4,
+   "language": "AutoHotkey",
+   "topics": []
+  },
+  {
+   "name": "storage-hunters-tool",
+   "url": "https://github.com/AlinaWan/storage-hunters-tool",
+   "text": "tool for lego storage hunters game",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "auto-chiseler",
+   "url": "https://github.com/AlinaWan/auto-chiseler",
+   "text": "chiseler for lego dig game",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "bees-tool",
+   "url": "https://github.com/AlinaWan/bees-tool",
+   "text": "tool for roblox bees game",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ctypes",
+    "macro",
+    "python",
+    "roblox",
+    "win32api"
+   ]
+  },
+  {
+   "name": "the-battle-bricks-macro",
+   "url": "https://github.com/AlinaWan/the-battle-bricks-macro",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "AutoHotkey",
+   "topics": []
+  },
+  {
+   "name": "SpellingBeeDictionary",
+   "url": "https://github.com/AlinaWan/SpellingBeeDictionary",
+   "text": "A compiled dictionary of words which appear in the Roblox game \"Spelling Bee\"",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "alinawan.github.io",
+   "url": "https://github.com/AlinaWan/alinawan.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Livia",
+   "url": "https://github.com/AlinaWan/Livia",
+   "text": "An avant-garde open-source C# automation framework and engine that brings reusable, extensible software architecture to Roblox macros, challenging the status quo of building automation as isolated, one-off scripts.",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "automation",
+    "csharp",
+    "macros",
+    "roblox",
+    "windows"
+   ]
+  },
+  {
+   "name": "you",
+   "url": "https://github.com/AlinaWan/you",
+   "text": "A collection of words, memories, and little things left unsaid.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "DiscordRPCClient",
+   "url": "https://github.com/AlinaWan/DiscordRPCClient",
+   "text": "A fully free, open-source, and unopinionated Discord Custom Rich Presence editor.",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "provision-windows-11",
+   "url": "https://github.com/AlinaWan/provision-windows-11",
+   "text": "provisioning script because im lazy",
+   "fork": false,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": []
+  },
+  {
+   "name": "punctuation-statistics",
+   "url": "https://github.com/AlinaWan/punctuation-statistics",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "vssettings",
+   "url": "https://github.com/AlinaWan/vssettings",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "tilty-tokens-solver",
+   "url": "https://github.com/AlinaWan/tilty-tokens-solver",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "gag-seed-shop-macro",
+   "url": "https://github.com/AlinaWan/gag-seed-shop-macro",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "AutoHotkey",
+   "topics": []
+  },
+  {
+   "name": "chython",
+   "url": "https://github.com/AlinaWan/chython",
+   "text": "Python in Chinese",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "mine-tool",
+   "url": "https://github.com/AlinaWan/mine-tool",
+   "text": "Mine Tool is currently a Proof of Concept (PoC) Python script designed for partially automating the mining minigame in the Roblox game Mine. This tool utilizes image processing with OpenCV and GUI control with Tkinter to provide real-time visual debugging and automated mouse actions.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "SillySealPlusPlus",
+   "url": "https://github.com/AlinaWan/SillySealPlusPlus",
+   "text": "SillySeal++ is a high-performance macro tool built exclusively for the Roblox game Be a Silly Seal. Designed by Riri, this precision-crafted software automates the fishing minigame with frame-perfect accuracy using real-time pixel color detection — so you can focus on collecting, upgrading, and being the silliest seal you can be.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "automation",
+    "macro",
+    "roblox"
+   ]
+  },
+  {
+   "name": "dig-tool-bin",
+   "url": "https://github.com/AlinaWan/dig-tool-bin",
+   "text": "bin for dig-tool (Forked from https://github.com/iamnotbobby/dig-tool; Azerty branches forked from https://github.com/sltcvtfk/dig-tool)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "dig-tool",
+   "url": "https://github.com/AlinaWan/dig-tool",
+   "text": "tool for lego dig game",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "AlinaWan",
+   "url": "https://github.com/AlinaWan/AlinaWan",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
