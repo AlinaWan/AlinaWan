@@ -1,8 +1,8 @@
 {
- "key": "7ed17d0f",
+ "key": "47271a6",
  "stars": 11,
- "contributions": 1953,
- "repos": 21,
+ "contributions": 1949,
+ "repos": 20,
  "followers": 7,
  "languages": [
   [
@@ -19,19 +19,19 @@
   ],
   [
    "JavaScript",
-   172879
+   65196
   ],
   [
    "CSS",
-   39635
-  ],
-  [
-   "HTML",
-   19878
+   15029
   ],
   [
    "C++",
    13013
+  ],
+  [
+   "HTML",
+   9334
   ]
  ],
  "days": [
@@ -89,7 +89,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 16,
     "today": false
    },
@@ -99,7 +99,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 18,
     "today": false
    },
@@ -116,12 +116,12 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 21,
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 22,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 36
  },
  "pins": [
@@ -273,15 +273,6 @@
    "fork": false,
    "stars": 1,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "alinawan.github.io",
-   "url": "https://github.com/AlinaWan/alinawan.github.io",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
