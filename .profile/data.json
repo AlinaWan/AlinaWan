@@ -1,9 +1,9 @@
 {
- "key": "6a785d4",
+ "key": "3b9a9696",
  "stars": 11,
  "contributions": 1960,
  "repos": 20,
- "followers": 7,
+ "followers": 8,
  "languages": [
   [
    "Python",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
